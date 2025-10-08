@@ -1,2 +1,2 @@
 # springai-logger
-How to Logging your application with SimpleAdvisor
+How to Logging your Spring AI application with SimpleAdvisor
